@@ -1,0 +1,40 @@
+[
+  {
+    "icon": "Icon1",
+    "heading": "Web Development",
+    "list": ["PHP", "MERN Stack", "MEAN Stack", ".NET", "JAVA", "Laravel"]
+  },
+  {
+    "icon": "Icon2",
+    "heading": "Loyalty Program",
+    "list": [
+      "Channel/B2B Loyalty Program",
+      "Influencer Loyalty Program",
+      "Customer Loyalty Program",
+      "Consumer Campaign Loyalty Program",
+      "Employee Reward Loyalty Program"
+    ]
+  },
+  {
+    "icon": "Icon3",
+    "heading": "Digital Marketing",
+    "list": [
+      "SEO",
+      "App Store Opt.",
+      "Social Media Marketing",
+      "PPC Campaign",
+      "Content Marketing & Management",
+      "E-commerce Marketing & Management"
+    ]
+  },
+  {
+    "icon": "Icon4",
+    "heading": "Mobile App Development",
+    "list": ["Android", "iOS App", "Hybrid App"]
+  },
+  {
+    "icon": "Icon5",
+    "heading": "UI/UX Development",
+    "list": ["PHP", "MERN Stack", "MEAN Stack", ".NET", "JAVA", "Laravel"]
+  }
+]
